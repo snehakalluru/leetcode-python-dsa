@@ -1,0 +1,21 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        
+        count_s = {}
+        count_t = {}
+
+        for x in s:
+            if x not in count_s:
+                count_s[x] = 1
+            else:
+                count_s[x] += 1
+        for x in t:
+            if x not in count_t:
+                count_t[x] = 1
+            else:
+                count_t[x] += 1
+
+        if count_s == count_t:
+            return True
+        else:
+            return False
