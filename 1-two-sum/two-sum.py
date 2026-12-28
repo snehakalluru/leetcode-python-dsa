@@ -1,11 +1,11 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
         value = {}
-        for n, num in enumerate(nums):
+        for index, num in enumerate(nums):
             diff = target - num
             if diff in value:
-                return [value[diff], n]
-            value[num] = n
+                return [value[diff], index]
+            value[num] = index
 
 
         
