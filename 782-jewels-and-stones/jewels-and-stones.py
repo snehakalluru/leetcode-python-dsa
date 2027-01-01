@@ -1,8 +1,12 @@
 class Solution:
     def numJewelsInStones(self, jewels: str, stones: str) -> int:
-       count = 0
-       for letter in stones:
-        if letter in jewels:
-            count += 1
-       return count
-            #count = 1
+
+        jewel_sets = set(jewels)
+        count = 0
+        for letter in stones:
+            if letter in jewel_sets:
+                count += 1
+        return count
+       
+
+       
